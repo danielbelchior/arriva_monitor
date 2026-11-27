@@ -219,3 +219,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 ha.py
+# arriva_tracker local config and state
+arriva_tracker.env
+arriva_tracker_state.json
+arriva_tracker_state.tmp
